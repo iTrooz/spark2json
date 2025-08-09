@@ -86,7 +86,7 @@ function toFlameNode(
             name = `${packageName || ''}${className}.${methodName}()`;
             const formattedValue = isAlloc
                 ? formatBytesShort(node.getTime())
-                : `${node.getTime()}ms`;
+                : `${node.getTime()}Dms`;
 
             tooltip = `${details.className}.${details.methodName}() - ${formattedValue}`;
         }

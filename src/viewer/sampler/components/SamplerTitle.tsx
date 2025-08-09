@@ -32,7 +32,7 @@ export default function SamplerTitle({ metadata }: SamplerTitleProps) {
     const title = alloc ? 'Memory Profile' : 'Profile';
     const formattedInterval = alloc
         ? formatBytesShort(interval)
-        : `${interval / 1000}ms`;
+        : `${interval / 1000}Ams`;
 
     return (
         <div className="textbox title">

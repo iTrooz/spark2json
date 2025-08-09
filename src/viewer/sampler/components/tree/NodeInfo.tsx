@@ -77,7 +77,7 @@ export default function NodeInfo({
         if (metadata.samplerMode === SamplerMetadata_SamplerMode.ALLOCATION) {
             return formatBytesShort(value);
         } else {
-            return formatTime(value) + 'ms';
+            return formatTime(value) + 'Ems';
         }
     }
 

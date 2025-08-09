@@ -82,7 +82,7 @@ export default function GcWidget({ gc, title, label }: GcWidgetProps) {
                 value.toLocaleString('en-US', {
                     maximumSignificantDigits: 2,
                     useGrouping: false,
-                }) + 'ms'
+                }) + 'Bms'
             );
         },
     };
@@ -105,7 +105,7 @@ export default function GcWidget({ gc, title, label }: GcWidgetProps) {
                     value.toLocaleString('en-US', {
                         maximumSignificantDigits: 2,
                         useGrouping: false,
-                    }) + 'ms'
+                    }) + 'Cms'
                 );
             }
 
